@@ -25,7 +25,6 @@ A collection of individual experiments with their own documentation.
 | # | Experiment | Description |
 |---|------------|-------------|
 | 001 | [Screenshot of a Screenshot](experiments/001-screenshot-compression/README.md) | Exploring how repeated screenshots affect image quality and file size. |
-| 002 | [Image Resolution Comparison](experiments/002-image-resolution/README.md) | Understanding image quality at different resolutions. |
 
 ---
 
